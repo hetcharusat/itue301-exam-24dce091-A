@@ -1,0 +1,13 @@
+const express = require('express');
+const cors = require('cors');
+const app = express();
+app.use(require('./middleware/requestLogger'));
+app.use(cors({ origin: (process.env.FRONTEND_ORIGIN || 'http://localhost:5173,http://127.0.0.1:5173').split(','), exposedHeaders: ['X-Cache'] }));
+app.use(express.json({ limit: '16kb' }));
+app.get('/api/v1/health', (req, res) => res.json({ success: true, service: 'SwiftParcel' }));
+app.use('/api/v1/auth', require('./routes/auth'));
+app.use('/api/v1/hubs', require('./routes/hubs'));
+app.use('/api/v1/parcels', require('./routes/parcels'));
+app.use((req, res) => res.status(404).json({ success: false, message: 'Route not found.' }));
+app.use(require('./middleware/errorHandler'));
+module.exports = app;

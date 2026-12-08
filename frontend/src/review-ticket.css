@@ -1,0 +1,49 @@
+.review-ticket{overflow:hidden;border:1px solid #dedbd6;border-radius:14px;background:#fff}
+.review-ticket-header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;background:#f2efeb}
+.review-ticket-header>span:first-child{display:flex;align-items:center;gap:9px;font-size:1rem;font-weight:650;color:#292724}
+.ticket-draft{font-size:.75rem;color:#665c4f;background:#fff5df;border:1px solid #e4cfa4;padding:5px 9px;border-radius:5px;white-space:nowrap}
+.booking-page .review-ticket .route-morph-surface{border:0;border-radius:0;padding:23px 22px 20px;background:transparent}
+.booking-page .review-ticket .review-route{padding:0 0 19px;gap:18px}
+.booking-page .review-ticket .review-route>div{min-width:0;max-width:45%}
+.booking-page .review-ticket .review-route strong{font-size:1.65rem;font-weight:600;line-height:1.2;overflow-wrap:anywhere;margin:10px 0 7px;letter-spacing:-.025em}
+.review-ticket .review-route small{font-size:.8125rem;color:#69635c}
+.booking-page .review-ticket .edit-route-button{width:auto;min-height:34px;padding:6px 10px;border:1px solid #ded8d0;background:#fff;font-size:.8125rem;gap:7px}
+.ticket-parcel-section{position:relative;padding:20px 22px;background:#f6f4f1;border-top:1px dashed #ccc4ba;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.ticket-parcel-section::before,.ticket-parcel-section::after{content:'';position:absolute;top:-10px;width:18px;height:18px;border:1px solid #dedbd6;border-radius:50%;background:var(--ground)}
+.ticket-parcel-section::before{left:-10px}.ticket-parcel-section::after{right:-10px}
+.booking-page .review-ticket .review-parcel{display:grid;grid-template-columns:1fr 1fr;gap:40px;border:0;margin:0;padding:0;flex:1}
+.review-ticket .review-parcel dt{font-size:.75rem;gap:6px}.review-ticket .review-parcel dd{margin:6px 0 0;font-size:1.125rem;font-weight:600;color:#292724}
+.review-ticket .edit-link{margin:0;white-space:nowrap;font-size:.8125rem;display:flex;align-items:center;gap:6px;min-height:36px}
+.booking-page .parcel-estimate{padding:0;overflow:hidden;background:#fff;border-radius:14px;border:1px solid #dedbd6}
+.estimate-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#292724;padding:18px 20px;color:#fff}
+.booking-page .estimate-heading h2{margin:0;font-size:1.125rem;color:inherit}
+.estimate-service{display:inline-flex;align-items:center;gap:5px;padding:5px 8px;border-radius:5px;font-size:.75rem;background:#eceff3;color:#414d5b}
+.estimate-service.express{background:#fff0e5;color:#96331c}
+.booking-page .parcel-estimate .summary-route{margin:0;padding:19px 20px;display:grid;grid-template-columns:1fr 1fr;gap:18px;border-bottom:1px solid #e3dfda;background:#f5f3ef}
+.parcel-estimate .summary-route>span{align-items:flex-start;gap:8px;min-width:0}.parcel-estimate .summary-route>span>svg{margin-top:3px;flex-shrink:0}.parcel-estimate .summary-route>span>span{display:block;color:#292724;overflow-wrap:anywhere;font-size:.9375rem;font-weight:500}
+.parcel-estimate .summary-route small{display:block;font-size:.6875rem;font-weight:400;color:#69635c;margin-bottom:4px}
+.estimate-breakdown{padding:19px 20px;display:grid;gap:15px}
+.parcel-estimate .summary-row{margin:0;align-items:center;gap:12px;font-size:.875rem;color:#5c5751}
+.parcel-estimate .summary-row strong{color:#292724;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.parcel-estimate .summary-row small{display:inline-block;margin-left:6px;color:#69635c;font-size:.6875rem}
+.parcel-estimate .express-charge{color:#96331c}
+.booking-page .parcel-estimate .estimate-total{margin:0;padding:20px!important;border-top:1px dashed #dfbba7;background:#f9e7dc;display:flex;align-items:center;justify-content:space-between;gap:12px;color:#753720}
+.parcel-estimate .estimate-total>span{font-size:.875rem;font-weight:600}.parcel-estimate .estimate-total .charge-value{font-size:2rem;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.15}
+.review-ticket button:focus-visible{outline:2px solid #96331c;outline-offset:3px}
+@media(max-width:760px){.ticket-parcel-section{flex-wrap:wrap}.review-ticket-header{flex-wrap:wrap}.booking-page .review-ticket .review-route strong{font-size:1.25rem}.booking-page .review-ticket .review-parcel{gap:20px}}
+
+/* Booking colors: neutral paper, rust action, green only for completion. */
+.booking-page .guided-step>h2{color:#292724}
+.booking-page .guided-step>h2>svg{color:#756b60}
+.booking-page .review-ticket .review-route>div>span,.booking-page .review-ticket .review-parcel dt{color:#686159}
+.review-ticket .review-route-line{border-color:#c7b6a6}
+.review-ticket-header>span:first-child>svg{color:#96331c}
+.booking-page .review-ticket .edit-route-button{color:#51473e}
+.booking-page .review-ticket .edit-route-button:hover{background:#f8eee7;border-color:#bf927b;color:#87351e}
+.parcel-estimate .summary-route>span>svg{color:#7c6352}
+.parcel-estimate .summary-row.express-charge strong{color:#96331c}
+.booking-page .morphing-steps{background:#f1efeb;border-color:#dedbd6}
+.booking-page .morphing-steps li>span,.booking-page .morphing-steps li>button{color:#625d55}
+.booking-page .morphing-steps::before{background:#fff6f0;border-color:#d8aa91}
+.booking-page .morphing-steps li.active>span,.booking-page .morphing-steps li.active>button{color:#96331c}
+.booking-page .review-ticket ::selection,.booking-page .parcel-estimate ::selection{background:#edc7b2;color:#292724}

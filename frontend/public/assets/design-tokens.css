@@ -1,0 +1,25 @@
+:root {
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --ink: #232524;
+  --muted: #626660;
+  --border: #dfe1dc;
+  --accent: #a73a20;
+  --accent-hover: #8e301b;
+  --surface: #ffffff;
+  --ground: #fafaf9;
+  --field-border: #c8ccc5;
+  --radius-control: 4px;
+  --radius-panel: 12px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --motion-fast: 150ms;
+  --motion-state: 240ms;
+  --motion-focus: 600ms;
+}

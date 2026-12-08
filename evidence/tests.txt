@@ -1,0 +1,99 @@
+
+> swiftparcel-api@1.0.0 test
+> node --test --test-concurrency=1 tests/api.test.js
+
+TAP version 13
+# [POST] [/api/v1/auth/register] [201] [278.42 ms]
+# [POST] [/api/v1/auth/register] [201] [269.38 ms]
+# [POST] [/api/v1/auth/register] [409] [367.97 ms]
+# Subtest: registration hashes passwords, ignores elevated role and never returns password
+ok 1 - registration hashes passwords, ignores elevated role and never returns password
+  ---
+  duration_ms: 3047.6129
+  type: 'test'
+  ...
+# [POST] [/api/v1/auth/login] [200] [411.00 ms]
+# [POST] [/api/v1/auth/login] [401] [260.24 ms]
+# Subtest: login issues one-hour JWT and rejects incorrect passwords
+ok 2 - login issues one-hour JWT and rejects incorrect passwords
+  ---
+  duration_ms: 686.1513
+  type: 'test'
+  ...
+# [GET] [/api/v1/parcels/my] [401] [0.75 ms]
+# [GET] [/api/v1/parcels/my] [401] [1.06 ms]
+# [PATCH] [/api/v1/hubs/6b17b9e4470f26af6d10fd70] [403] [1.15 ms]
+# [GET] [/not-a-route] [404] [0.61 ms]
+# [POST] [/api/v1/parcels] [400] [1.37 ms]
+# Subtest: middleware returns 401, 403 and structured 404/400 without database writes
+ok 3 - middleware returns 401, 403 and structured 404/400 without database writes
+  ---
+  duration_ms: 290.9881
+  type: 'test'
+  ...
+# [POST] [/api/v1/parcels] [201] [446.58 ms]
+# [POST] [/api/v1/parcels] [201] [201.67 ms]
+# [POST] [/api/v1/parcels] [400] [56.09 ms]
+# [POST] [/api/v1/parcels] [400] [104.05 ms]
+# Subtest: booking calculates charge, rejects inactive/missing hubs and creates unique tracking IDs
+ok 4 - booking calculates charge, rejects inactive/missing hubs and creates unique tracking IDs
+  ---
+  duration_ms: 821.2366
+  type: 'test'
+  ...
+# [GET] [/api/v1/parcels/my] [200] [127.66 ms]
+# [GET] [/api/v1/parcels/my] [200] [93.26 ms]
+# Subtest: list is owner-scoped, newest first, and populates origin hub
+ok 5 - list is owner-scoped, newest first, and populates origin hub
+  ---
+  duration_ms: 227.4694
+  type: 'test'
+  ...
+# [PATCH] [/api/v1/parcels/6b17b9e6470f26af6d10fd82/cancel] [403] [57.37 ms]
+# [PATCH] [/api/v1/parcels/6b17b9e6470f26af6d10fd82/cancel] [200] [239.32 ms]
+# [PATCH] [/api/v1/parcels/6b17b9e6470f26af6d10fd82/cancel] [400] [414.59 ms]
+# Subtest: only owner can cancel, and cancellation cannot be repeated
+ok 6 - only owner can cancel, and cancellation cannot be repeated
+  ---
+  duration_ms: 720.5164
+  type: 'test'
+  ...
+# [PATCH] [/api/v1/parcels/6b17b9e7470f26af6d10fd87/status] [400] [61.28 ms]
+# [PATCH] [/api/v1/parcels/6b17b9e7470f26af6d10fd87/status] [400] [172.09 ms]
+# [PATCH] [/api/v1/parcels/6b17b9e7470f26af6d10fd87/status] [200] [210.28 ms]
+# [PATCH] [/api/v1/parcels/6b17b9e7470f26af6d10fd87/status] [400] [75.48 ms]
+# [PATCH] [/api/v1/parcels/6b17b9e7470f26af6d10fd87/status] [200] [170.64 ms]
+# [PATCH] [/api/v1/parcels/6b17b9e7470f26af6d10fd87/status] [200] [178.94 ms]
+# [PATCH] [/api/v1/parcels/6b17b9e7470f26af6d10fd87/status] [400] [42.44 ms]
+# Subtest: agent progression forbids skips/backward moves; concurrent updates cannot double-advance
+ok 7 - agent progression forbids skips/backward moves; concurrent updates cannot double-advance
+  ---
+  duration_ms: 851.1718
+  type: 'test'
+  ...
+# [GET] [/api/v1/hubs] [200] [46.77 ms]
+# [GET] [/api/v1/hubs] [200] [1.48 ms]
+# [PATCH] [/api/v1/hubs/6b17b9e4470f26af6d10fd70] [200] [130.42 ms]
+# [GET] [/api/v1/hubs] [200] [42.53 ms]
+# Subtest: cache returns MISS then HIT, invalidates on hub update, and refreshes state
+ok 8 - cache returns MISS then HIT, invalidates on hub update, and refreshes state
+  ---
+  duration_ms: 242.776
+  type: 'test'
+  ...
+# [PATCH] [/api/v1/parcels/bad-id/cancel] [400] [4.54 ms]
+# Subtest: schema and identifier errors are safe structured JSON
+ok 9 - schema and identifier errors are safe structured JSON
+  ---
+  duration_ms: 13.3606
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7601.4308

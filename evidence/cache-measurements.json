@@ -1,0 +1,25 @@
+{
+  "measuredAt": "2026-12-08T08:03:50.569Z",
+  "method": "Node fetch end-to-end wall-clock, local API backed by MongoDB Atlas; not Postman",
+  "timings": [
+    {
+      "run": 1,
+      "missMs": 69.15,
+      "hitMs": 3.47
+    },
+    {
+      "run": 2,
+      "missMs": 120.24,
+      "hitMs": 3.36
+    },
+    {
+      "run": 3,
+      "missMs": 85.51,
+      "hitMs": 2.2
+    }
+  ],
+  "averages": {
+    "missMs": 91.63,
+    "hitMs": 3.01
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "method": "POST",
+  "endpoint": "/auth/register",
+  "status": 409,
+  "xCache": null,
+  "ms": 285.04,
+  "data": {
+    "success": false,
+    "message": "A record with that unique value already exists."
+  }
+}

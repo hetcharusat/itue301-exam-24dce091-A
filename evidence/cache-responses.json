@@ -1,0 +1,86 @@
+{
+  "miss": {
+    "method": "GET",
+    "endpoint": "/hubs",
+    "status": 200,
+    "xCache": "MISS",
+    "ms": 69.15,
+    "data": {
+      "success": true,
+      "hubs": [
+        {
+          "_id": "6b17b8bf78f058b97b55d3f3",
+          "name": "Ahmedabad Central",
+          "__v": 0,
+          "city": "Ahmedabad",
+          "createdAt": "2026-12-08T07:58:57.303Z",
+          "isOperational": true,
+          "pincode": "380001",
+          "updatedAt": "2026-12-08T08:03:47.153Z"
+        },
+        {
+          "_id": "6b17b8c078f058b97b55d3f5",
+          "name": "Surat South",
+          "__v": 0,
+          "city": "Surat",
+          "createdAt": "2026-12-08T07:58:57.521Z",
+          "isOperational": false,
+          "pincode": "395001",
+          "updatedAt": "2026-12-08T07:58:57.521Z"
+        },
+        {
+          "_id": "6b17b8bf78f058b97b55d3f4",
+          "name": "Vadodara Gateway",
+          "__v": 0,
+          "city": "Vadodara",
+          "createdAt": "2026-12-08T07:58:57.418Z",
+          "isOperational": true,
+          "pincode": "390001",
+          "updatedAt": "2026-12-08T07:58:57.418Z"
+        }
+      ]
+    }
+  },
+  "hit": {
+    "method": "GET",
+    "endpoint": "/hubs",
+    "status": 200,
+    "xCache": "HIT",
+    "ms": 3.47,
+    "data": {
+      "success": true,
+      "hubs": [
+        {
+          "_id": "6b17b8bf78f058b97b55d3f3",
+          "name": "Ahmedabad Central",
+          "__v": 0,
+          "city": "Ahmedabad",
+          "createdAt": "2026-12-08T07:58:57.303Z",
+          "isOperational": true,
+          "pincode": "380001",
+          "updatedAt": "2026-12-08T08:03:47.153Z"
+        },
+        {
+          "_id": "6b17b8c078f058b97b55d3f5",
+          "name": "Surat South",
+          "__v": 0,
+          "city": "Surat",
+          "createdAt": "2026-12-08T07:58:57.521Z",
+          "isOperational": false,
+          "pincode": "395001",
+          "updatedAt": "2026-12-08T07:58:57.521Z"
+        },
+        {
+          "_id": "6b17b8bf78f058b97b55d3f4",
+          "name": "Vadodara Gateway",
+          "__v": 0,
+          "city": "Vadodara",
+          "createdAt": "2026-12-08T07:58:57.418Z",
+          "isOperational": true,
+          "pincode": "390001",
+          "updatedAt": "2026-12-08T07:58:57.418Z"
+        }
+      ]
+    }
+  }
+}

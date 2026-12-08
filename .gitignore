@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+evidence/private/
+
+.codex/
+.impeccable/
+*.zip
+
+# Superseded PDF; the requested submission report is Word.
+24DCE091_SetA_Report.pdf
